@@ -1,0 +1,174 @@
+body.dark .offers {
+    background: linear-gradient(180deg, #0f172a, #1e293b);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8);
+}
+
+body.dark .offers-left h1 {
+    color: #f1f5f9; /* روشن، مشابه popular h1 */
+}
+
+body.dark .offers-left p {
+    color: #a0aec0; /* خاکستری روشن */
+}
+
+body.dark .offers-left button {
+    background: linear-gradient(135deg, #64ffda, #38b2ac); /* هماهنگ با رنگ سبزآبی popular hr */
+    color: #121212;
+    box-shadow: 0 4px 12px rgba(100, 255, 218, 0.6);
+}
+
+body.dark .offers-left button:hover {
+    box-shadow: 0 6px 18px rgba(56, 178, 172, 0.8);
+}
+
+body.dark .offers-right img {
+    filter: brightness(0.85);
+    border-radius: 1rem;
+}
+
+
+.offers {
+    width: 100%;
+    max-width: 1200px;
+    margin: 2.5rem auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #fde1ff, rgba(225, 255, 234, 0.13));
+    border-radius: 1.5rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+.offers-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.offers-left h1 {
+    font-size: 3rem;
+    color: #222;
+    margin: 0;
+    line-height: 1.2;
+    font-weight: 700;
+    word-break: break-word;
+}
+
+.offers-left p {
+    font-size: 1.125rem;
+    color: #444;
+    font-weight: 500;
+    margin: 0.5rem 0 1rem;
+}
+
+.offers-left button {
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, #ff4141, #ff7373);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(255, 65, 65, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    width: fit-content;
+}
+
+.offers-left button::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: all 0.4s ease;
+}
+
+.offers-left button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255, 65, 65, 0.4);
+}
+
+.offers-left button:hover::after {
+    left: 100%;
+}
+
+.offers-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.offers-right img {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 1rem;
+    display: block;
+}
+
+/* واکنش‌گرایی برای تبلت */
+@media (max-width: 1024px) {
+    .offers {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem 1rem;
+        gap: 1rem;
+    }
+
+    .offers-left h1 {
+        font-size: 2.5rem;
+    }
+
+    .offers-left button {
+        margin: 0 auto;
+    }
+
+    .offers-right img {
+        max-width: 80%;
+    }
+}
+
+/* واکنش‌گرایی برای موبایل */
+@media (max-width: 768px) {
+    .offers {
+        margin: 1.5rem auto;
+        padding: 1rem;
+        gap: 0.75rem;
+    }
+
+    .offers-left h1 {
+        font-size: 2rem;
+    }
+
+    .offers-left p {
+        font-size: 1rem;
+    }
+
+    .offers-left button {
+        font-size: 0.9rem;
+        padding: 0.75rem 1.5rem;
+        margin: 0 auto;
+    }
+
+    .offers-right img {
+        max-width: 100%;
+        max-height: 250px;
+        object-fit: cover;
+    }
+}

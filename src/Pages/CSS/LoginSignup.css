@@ -1,0 +1,193 @@
+body.dark .loginSingUp {
+    background: linear-gradient(180deg, #0f172a, #1e293b);
+    color: #cbd5e1;
+}
+
+body.dark .loginSingUp-container {
+    background: #1e293b;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+
+body.dark .loginSingUp-container h1 {
+    color: #f1f5f9;
+}
+
+body.dark .loginSingUp-fields input {
+    background: #334155;
+    color: #f1f5f9;
+    border: 1px solid #475569;
+}
+
+body.dark .loginSingUp-fields input::placeholder {
+    color: #94a3b8;
+}
+
+body.dark .loginSingUp-container button {
+    background: #64ffda;
+    color: #0f172a;
+}
+
+body.dark .loginSingUp-container button:hover {
+    background: #5eead4;
+}
+
+body.dark .loginSingUp-login {
+    color: #cbd5e1;
+}
+
+body.dark .loginSingUp-login span {
+    color: #64ffda;
+}
+
+body.dark .loginSingUp-agree {
+    color: #cbd5e1;
+}
+
+.form-error {
+    color: red;
+    font-size: 0.85rem;
+    margin-top: 4px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+
+
+.loginSingUp {
+    width: 100%;
+    min-height: 100vh;
+    background: #fce3fe;
+    padding-top: 100px;
+    box-sizing: border-box;
+
+}
+
+.loginSingUp-container {
+    width: 580px;
+    height: auto;
+    background: white;
+    margin: auto;
+    padding: 40px 60px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.loginSingUp-container h1 {
+    margin: 20px 0;
+}
+
+.loginSingUp-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+    margin-top: 30px;
+}
+
+.loginSingUp-fields input {
+    height: 72px;
+    width: 100%;
+    padding-left: 20px;
+    border: 1px solid #c9c9c9;
+    outline: none;
+    color: #5c5c5c;
+    font-size: 18px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.loginSingUp-container button {
+    width: 100%;
+    height: 72px;
+    color: white;
+    background: #ff4141;
+    margin-top: 30px;
+    font-size: 24px;
+    border: none;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.loginSingUp-container button:hover {
+    background: #e73838;
+}
+
+.loginSingUp-login {
+    margin-top: 20px;
+    color: #5c5c5c;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.loginSingUp-login span {
+    color: #ff4141;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.loginSingUp-agree {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 25px;
+    gap: 20px;
+    color: #5c5c5c;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* 📱 Mobile */
+@media (max-width: 600px) {
+    .loginSingUp-container {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .loginSingUp-fields input {
+        height: 56px;
+        font-size: 16px;
+    }
+
+    .loginSingUp-container button {
+        height: 56px;
+        font-size: 18px;
+    }
+
+    .loginSingUp-login {
+        font-size: 16px;
+    }
+
+    .loginSingUp-agree {
+        flex-direction: column;
+        font-size: 14px;
+        gap: 10px;
+    }
+}
+
+/* 📱📲 Tablet */
+@media (min-width: 601px) and (max-width: 1400px) {
+    .loginSingUp-container {
+        width: 80%;
+        padding: 40px;
+    }
+
+    .loginSingUp-fields input {
+        height: 64px;
+        font-size: 17px;
+    }
+
+    .loginSingUp-container button {
+        height: 64px;
+        font-size: 20px;
+    }
+
+    .loginSingUp-login {
+        font-size: 17px;
+    }
+
+    .loginSingUp-agree {
+        font-size: 16px;
+    }
+}

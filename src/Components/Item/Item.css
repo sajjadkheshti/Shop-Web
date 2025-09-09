@@ -1,0 +1,137 @@
+body.dark .item {
+    background-color: #1e293b; /* slate-800 */
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+body.dark .item p {
+    color: #f1f5f9; /* slate-100 */
+}
+
+body.dark .item-price-old {
+    color: #94a3b8; /* slate-400 */
+}
+
+body.dark .item-price-new {
+    color: #4ade80; /* green-400 */
+}
+
+
+.discount-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: #ef4444;
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.item {
+    width: 21.875rem; /* 350px */
+    background-color: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 1rem;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.item:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-4px);
+}
+
+.item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+.item img:hover {
+    transform: scale(1.03);
+}
+
+.item p {
+    margin: 0.75rem 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.item-prices {
+    display: flex;
+    gap: 1.25rem;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.item-price-new {
+    color: #16a34a; /* سبز موفقیت */
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.item-price-old {
+    color: #8c8c8c;
+    font-size: 1.125rem;
+    font-weight: 500;
+    text-decoration: line-through;
+}
+
+/* ریسپانسیو: تبلت (زیر 1024px) */
+@media (max-width: 64rem) {
+    .item {
+        width: 18.75rem; /* 300px */
+    }
+
+    .item p {
+        font-size: 0.95rem;
+    }
+
+    .item-price-new,
+    .item-price-old {
+        font-size: 1rem;
+    }
+
+    .item-prices {
+        gap: 1rem;
+    }
+}
+
+/* ریسپانسیو: موبایل (زیر 768px) */
+@media (max-width: 48rem) {
+    .item {
+        width: 100%;
+        max-width: 16.25rem; /* 260px */
+        padding: 0.75rem;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+        transform: none;
+    }
+
+    .item img {
+        height: auto;
+    }
+
+    .item p {
+        font-size: 0.875rem;
+    }
+
+    .item-price-new,
+    .item-price-old {
+        font-size: 0.95rem;
+    }
+
+    .item-prices {
+        gap: 0.75rem;
+    }
+
+    .item:hover {
+        transform: none;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    }
+}

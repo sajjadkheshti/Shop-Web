@@ -1,0 +1,288 @@
+/* ======= Dark Mode for Hero ======= */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+body.dark .hero {
+    /*background: linear-gradient(270deg, #1a1a2e, #16213e, #88304e);*/
+    /*background-size: 600% 600%;*/
+    /*animation: gradientShift 25s linear infinite;*/
+
+    /*background: linear-gradient(135deg, #0f172a, #001f1f 60%, #003333 100%);*/
+
+    /*backdrop-filter: blur(10px);*/
+    /*background-color: rgba(15, 23, 42, 0.8);*/
+
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.9), #121826 100%);
+
+    color: #e0e0e0;
+}
+
+body.dark .hero-left h2 {
+    color: #cbd5e1; /* رنگ روشن‌تر برای تیتر */
+}
+
+body.dark .hero-left p {
+    color: #94a3b8; /* رنگ ملایم‌تر برای متن‌های بزرگ */
+}
+
+body.dark .hero-hand-icon p {
+    color: #64ffda; /* همون رنگ آبی نئونی برای کنتراست */
+}
+
+body.dark .hero-latest-btn {
+    background: linear-gradient(135deg, #64ffda, #00bfa5);
+    color: #000;
+    box-shadow: 0 0.5rem 1rem rgba(0, 191, 165, 0.3);
+}
+
+body.dark .hero-latest-btn::after {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+body.dark .hero-latest-btn:hover {
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 191, 165, 0.5);
+}
+
+body.dark .hero-left p,
+body.dark .hero-hand-icon img {
+    filter: brightness(1.1);
+}
+
+body.dark .hero-right img {
+    filter: drop-shadow(0 0 5px rgba(100, 255, 218, 0.7));
+}
+
+
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    padding-left: 5rem;
+    line-height: 1.2;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.hero-left h2 {
+    color: #0a0a0a;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 0.05rem;
+    margin: 0;
+}
+
+.hero-left p {
+    color: #1a1a1a;
+    font-size: 7rem;
+    font-weight: 800;
+    letter-spacing: 0.1rem;
+    margin: 0;
+    word-break: break-word;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.hero-hand-icon img {
+    width: 7rem;
+    height: auto;
+}
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    width: clamp(10rem, 50%, 20rem);
+    height: 4.5rem;
+    border: none;
+    border-radius: 3rem;
+    margin-top: 2rem;
+    background: linear-gradient(135deg, #ff4141, #ff7a7a);
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0.5rem 1rem rgba(255, 65, 65, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-latest-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: left 0.4s ease;
+}
+
+.hero-latest-btn:hover::after {
+    left: 100%;
+}
+
+.hero-latest-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.75rem 1.5rem rgba(255, 65, 65, 0.4);
+}
+
+.hero-right {
+    z-index: 1;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 2rem;
+    box-sizing: border-box;
+}
+
+.hero-right img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* تبلت (زیر 1024px) */
+@media (max-width: 64rem) {
+    .hero {
+        padding: 0 1rem;
+        flex-wrap: wrap;
+    }
+
+    .hero-left {
+        padding-left: 2rem;
+        gap: 1.25rem;
+    }
+
+    .hero-left h2 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        letter-spacing: 0.04rem;
+    }
+
+    .hero-left p {
+        font-size: 4.5rem;
+        font-weight: 800;
+        letter-spacing: 0.08rem;
+    }
+
+    .hero-hand-icon {
+        gap: 1.25rem;
+    }
+
+    .hero-hand-icon img {
+        width: 5rem;
+    }
+
+    .hero-latest-btn {
+        width: clamp(8rem, 40%, 16rem);
+        height: 4rem;
+        font-size: 1.25rem;
+        gap: 0.875rem;
+        margin-top: 1.75rem;
+    }
+
+    .hero-latest-btn div {
+        font-size: 1rem;
+    }
+
+    .hero-right {
+        padding-right: 1rem;
+    }
+
+    .hero-right img {
+        max-width: 90%;
+    }
+}
+
+/* موبایل (زیر 768px) */
+@media (max-width: 48rem) {
+    .hero {
+        height: auto;
+        flex-direction: column;
+        padding: 0 1rem;
+        overflow-x: hidden;
+    }
+
+    .hero-left {
+        padding-left: 0;
+        gap: 0.75rem;
+        order: 2;
+        text-align: center;
+        width: 100%;
+    }
+
+    .hero-left h2 {
+        font-size: 1.25rem;
+    }
+
+    .hero-left p {
+        font-size: 2.5rem;
+    }
+
+    .hero-hand-icon {
+        justify-content: center;
+        gap: 0.75rem;
+    }
+
+    .hero-hand-icon img {
+        width: 3rem;
+    }
+
+    .hero-latest-btn {
+        width: clamp(8rem, 60%, 12rem);
+        height: 2.5rem;
+        font-size: 1rem;
+        gap: 0.5rem;
+        margin: 1rem auto;
+    }
+
+    .hero-right {
+        order: 1;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem 0;
+    }
+
+    .hero-right img {
+        max-width: 100%;
+        max-height: 300px;
+        object-fit: contain;
+        display: block;
+    }
+}

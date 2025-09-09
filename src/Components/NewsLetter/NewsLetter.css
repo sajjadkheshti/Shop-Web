@@ -1,0 +1,166 @@
+body.dark .newsletter {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 60%);
+}
+
+body.dark .newsletter h1,
+body.dark .newsletter p {
+    color: #f1f5f9;
+}
+
+body.dark .newsletter-input-container {
+    background: #1e293b;
+    border: 1px solid #334155;
+}
+
+body.dark .newsletter input {
+    color: #cbd5e1;
+}
+
+body.dark .newsletter-input-container button {
+    background: #64ffda;
+    color: #0f172a;
+    box-shadow: 0 4px 12px rgba(100, 255, 218, 0.5);
+}
+
+body.dark .newsletter-input-container button:hover {
+    background-color: #3bc9b8;
+}
+
+
+
+.newsletter {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 9.375rem;
+    padding: 0 2rem;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, #fde1ff 0%, #e1ffea22 60%);
+    gap: 1.875rem;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.newsletter h1 {
+    color: #454545;
+    font-size: 3.4375rem;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+}
+
+.newsletter p {
+    color: #454545;
+    font-size: 1.25rem;
+    margin: 0;
+    text-align: center;
+}
+
+.newsletter-input-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    max-width: 730px;
+    width: 100%;
+    height: 4.375rem;
+    border-radius: 5rem;
+    border: 1px solid #e3e3e3;
+    padding: 0 1rem;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.newsletter input {
+    flex: 1;
+    border: none;
+    outline: none;
+    margin-left: 1rem;
+    font-size: 1.125rem;
+    font-family: 'Poppins', sans-serif;
+    color: #616161;
+    background: transparent;
+}
+
+.newsletter-input-container button {
+    width: 13.125rem;
+    height: 100%;
+    border-radius: 5rem;
+    background: black;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-input-container button:hover {
+    background-color: #333;
+}
+
+/* تبلت */
+@media (max-width: 1024px) {
+    .newsletter {
+        height: auto;
+        margin-bottom: 6rem;
+        padding: 0 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .newsletter h1 {
+        font-size: 2.75rem;
+    }
+
+    .newsletter p {
+        font-size: 1.125rem;
+    }
+
+    .newsletter-input-container {
+        height: 3.5rem;
+        padding: 0 1rem;
+    }
+
+    .newsletter-input-container button {
+        width: 10rem;
+        font-size: 0.95rem;
+    }
+}
+
+/* موبایل */
+@media (max-width: 768px) {
+    .newsletter {
+        padding: 0 1rem;
+        gap: 1rem;
+    }
+
+    .newsletter h1 {
+        font-size: 2rem;
+    }
+
+    .newsletter p {
+        font-size: 1rem;
+    }
+
+    .newsletter-input-container {
+        flex-direction: column;
+        height: auto;
+        padding: 1rem;
+        border-radius: 2rem;
+        gap: 0.75rem;
+    }
+
+    .newsletter input {
+        width: 100%;
+        margin: 0;
+        font-size: 0.95rem;
+    }
+
+    .newsletter-input-container button {
+        width: 100%;
+        height: 2.5rem;
+        font-size: 0.9rem;
+    }
+}

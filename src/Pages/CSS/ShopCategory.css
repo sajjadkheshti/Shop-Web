@@ -1,0 +1,143 @@
+body.dark {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark .shopCategory-banner {
+    filter: brightness(0.8);
+}
+
+body.dark .shopCategory-indexSort p,
+body.dark .shopCategory-sort {
+    color: #ccc;
+    border-color: #555;
+    background-color: #222;
+}
+
+body.dark .shopCategory-loadMore {
+    background: #333;
+    color: #bbb;
+}
+
+
+
+/* برای اطمینان از محاسبه صحیح عرض و padding */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* کانتینر مرکزی */
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* بنر */
+.shopCategory-banner {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    margin: 30px auto;
+}
+
+/* بخش بالایی انتخاب */
+.shopCategory-indexSort {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* متن */
+.shopCategory-indexSort p span {
+    font-weight: 600;
+}
+
+/* دکمه مرتب سازی */
+.shopCategory-sort {
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1px solid #888;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.shopCategory-sort img {
+    width: 15px;
+}
+
+/* لیست محصولات */
+.shopCategory-products {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px 30px;
+}
+
+/* دکمه بارگذاری بیشتر */
+.shopCategory-loadMore {
+    margin: 80px auto 150px;
+    width: 233px;
+    max-width: 90vw;
+    height: 69px;
+    border-radius: 75px;
+    background: #ededed;
+    color: #787878;
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* واکنشگرایی */
+
+/* تبلت */
+@media (max-width: 1024px) {
+    .shopCategory-banner {
+        height: 300px;
+    }
+
+    .shopCategory-loadMore {
+        margin: 100px auto;
+    }
+}
+
+/* موبایل */
+@media (max-width: 480px) {
+    .shopCategory-banner {
+        height: 200px;
+    }
+
+    .shopCategory-indexSort {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .shopCategory-loadMore {
+        width: 180px;
+        height: 50px;
+        font-size: 16px;
+    }
+}
+
+/* جلوگیری از اسکرول افقی */
+html, body {
+    overflow-x: hidden;
+}
+
+@media (min-width: 1025px) {
+    .shopCategory-products {
+        gap: 80px 100px; /* 80px فاصله عمودی، 50px فاصله افقی */
+    }
+}

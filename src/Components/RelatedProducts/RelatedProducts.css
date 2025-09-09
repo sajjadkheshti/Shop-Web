@@ -1,0 +1,81 @@
+body.dark .relatedProducts {
+    background-color: #1e293b;
+    color: #cbd5e1;
+}
+
+body.dark .relatedProducts h1 {
+    color: #a5b4fc;
+}
+
+body.dark .relatedProducts hr {
+    background: #475569;
+    border-color: transparent;
+}
+
+body.dark .relatedProducts-item {
+    /* در صورت نیاز می‌تونید رنگ پس‌زمینه یا سایه اضافه کنید */
+}
+
+
+
+.relatedProducts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-height: 50vh;
+    padding: 50px 20px;
+}
+
+.relatedProducts h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.relatedProducts hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+    border: none;
+}
+
+.relatedProducts-item {
+    display: flex;
+    margin-top: 50px;
+    gap: 30px;
+    flex-wrap: wrap; /* اجازه میده آیتم‌ها بریزن پایین */
+    justify-content: center; /* وسط چین کردن آیتم‌ها */
+}
+
+/* واکنشگرا برای تبلت */
+@media (max-width: 768px) {
+    .relatedProducts h1 {
+        font-size: 36px;
+    }
+    .relatedProducts hr {
+        width: 150px;
+        height: 5px;
+    }
+    .relatedProducts-item {
+        gap: 20px;
+    }
+}
+
+/* واکنشگرا برای موبایل */
+@media (max-width: 480px) {
+    .relatedProducts h1 {
+        font-size: 28px;
+    }
+    .relatedProducts hr {
+        width: 100px;
+        height: 4px;
+    }
+    .relatedProducts-item {
+        flex-direction: column; /* آیتم‌ها رو ستون کن */
+        margin-top: 30px;
+        gap: 15px;
+    }
+}
